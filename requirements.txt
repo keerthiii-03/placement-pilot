@@ -1,0 +1,7 @@
+streamlit
+langgraph
+google-genai
+pydantic
+python-dotenv
+pypdf
+ddgs
