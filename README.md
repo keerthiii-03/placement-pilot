@@ -6,10 +6,25 @@ researches the company and writes a readiness report with sources.
 ## Workflow
 
 ```mermaid
-flowchart LR
-  Planner --> Analysis --> Research --> Verify
-  Verify -->|too few facts, max 3 tries| Research
-  Verify --> Writer
+flowchart TD
+  IN(["Resume + Company + Job description"])
+  P["<b>1. Planner</b><br/>Reads the job requirements"]
+  A["<b>2. Analysis</b><br/>Scores the skill match"]
+  R["<b>3. Research</b><br/>Searches the web"]
+  V{"<b>4. Verification</b><br/>Enough supported facts?"}
+  W["<b>5. Writer</b><br/>Creates report and study plan"]
+  OUT(["Readiness report with sources"])
+
+  IN --> P --> A --> R --> V
+  V -- "No: retry, max 3 tries" --> R
+  V -- "Yes, or tries used up" --> W --> OUT
+
+  classDef io fill:#1f2937,stroke:#9ca3af,color:#fff
+  classDef agent fill:#4c3fb1,stroke:#a78bfa,color:#fff
+  classDef check fill:#92580c,stroke:#fbbf24,color:#fff
+  class IN,OUT io
+  class P,A,R,W agent
+  class V check
 ```
 
 ## Features
