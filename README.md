@@ -3,6 +3,9 @@
 A multi-agent system that compares a resume with a job description,
 researches the company and writes a readiness report with sources.
 
+## Demo video
+[![Watch the PlacementPilot demo](https://img.youtube.com/vi/VIDEO_ID/hqdefault.jpg)](https://youtu.be/aUAf1ZbMuK8)
+
 ## Workflow
 
 ```mermaid
